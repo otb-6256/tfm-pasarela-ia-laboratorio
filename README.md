@@ -6,6 +6,15 @@ El laboratorio despliega la pasarela de código abierto [MindRouter](https://git
 
 > Los resultados proceden de un entorno de laboratorio sin GPU y **no representan el rendimiento de la infraestructura del hospital**. Ninguna prueba usa datos de pacientes: todas las peticiones son textos sintéticos.
 
+## Alcance y confidencialidad
+
+El TFM se plantea para el escenario del Hospital del Mar, pero **este repositorio solo contiene un laboratorio local**, montado en una máquina virtual en un equipo personal. Como el repositorio es público, de forma deliberada:
+
+- No incluye información de la infraestructura del hospital (servidores, direcciones, configuración de red, sistemas de identidad ni aplicaciones), ni datos de pacientes o de personal.
+- Los datos del hospital que utiliza la memoria son supuestos del escenario y se tratan solo en ella, de forma general.
+- Las pruebas usan textos sintéticos y usuarios ficticios creados para el laboratorio (`lab_estudiante`, `lab_staff`, `lab_faculty`, `lab_cuota`, `lab_cuota2`).
+- Ninguna cifra de este repositorio describe la infraestructura del hospital ni su rendimiento.
+
 ## Estructura
 
 | Ruta | Contenido |
