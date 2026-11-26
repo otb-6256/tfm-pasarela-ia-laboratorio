@@ -1,0 +1,30 @@
+Fecha: 2026-11-26T14:56:24+0100
+grupo creado: 200 {'id': 9, 'name': 'lab_cuota'}
+usuario creado: 200 lab_cuota | clave creada: 200
+Presupuesto del grupo: 400 tokens; estado inicial: {'tokens_usados': 0, 'presupuesto': 400}
+
+# 1. Peticiones hasta agotar el presupuesto (max_tokens=60)
+  petición  1: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición  2: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición  3: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición  4: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición  5: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición  6: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición  7: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición  8: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición  9: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 10: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 11: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 12: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 13: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 14: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 15: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 16: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 17: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 18: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 19: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  petición 20: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+
+# 2. Se sube el presupuesto del grupo a 5000 tokens
+  PATCH del grupo: HTTP 200
+  nueva petición: HTTP 200 | {'tokens_usados': 0, 'presupuesto': 5000}

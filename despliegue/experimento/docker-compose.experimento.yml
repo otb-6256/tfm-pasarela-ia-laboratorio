@@ -1,0 +1,10 @@
+# Laboratorio TFM (2026-11-26). Solo para los experimentos de diagnóstico del reparto.
+# Sustituye el módulo del planificador por una copia con dos parámetros (ver 08_parche_planificador.diff).
+# Con los valores por defecto (0.1 y 1) el comportamiento es idéntico al original.
+services:
+  app:
+    volumes:
+      - /mnt/tfm-lab/experimento/fairshare_experimento.py:/app/backend/app/core/scheduler/fairshare.py:ro
+    environment:
+      - TFM_FACTOR_BONIFICACION_ESPERA=${TFM_FACTOR_BONIFICACION_ESPERA:-0.1}
+      - TFM_REAJUSTE_DEFICITS=${TFM_REAJUSTE_DEFICITS:-1}

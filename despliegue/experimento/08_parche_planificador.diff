@@ -1,0 +1,30 @@
+--- fairshare_original.py	2026-11-26 14:43:03
++++ fairshare_experimento.py	2026-11-26 14:43:03
+@@ -14,6 +14,7 @@
+ 
+ """Fair-share scheduling with Weighted Deficit Round Robin (WDRR)."""
+ 
++import os  # TFM (experimento)
+ import asyncio
+ from collections import defaultdict
+ from dataclasses import dataclass, field
+@@ -149,7 +150,8 @@
+             deprioritization_factor = await self._compute_deprioritization(job.user_id)
+ 
+             # Add small time-based factor to prevent starvation
+-            wait_bonus = job.get_queue_time_seconds() * 0.1
++            # TFM (experimento): factor de la bonificación por espera, 0.1 en el original
++            wait_bonus = job.get_queue_time_seconds() * float(os.environ.get("TFM_FACTOR_BONIFICACION_ESPERA", "0.1"))
+ 
+             priority = base_priority * deprioritization_factor + wait_bonus
+ 
+@@ -259,6 +261,9 @@
+ 
+         Called periodically to normalize the deficit values.
+         """
++        # TFM (experimento): TFM_REAJUSTE_DEFICITS=0 desactiva el reajuste periódico
++        if os.environ.get("TFM_REAJUSTE_DEFICITS", "1") == "0":
++            return
+         async with self._lock:
+             if not self._user_states:
+                 return

@@ -1,0 +1,950 @@
+[
+ {
+  "t_s": 0.0,
+  "cola": {
+   "total": 0,
+   "by_user": {},
+   "by_model": {},
+   "average_wait_seconds": 0.0
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 10.0,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 6.068003133333334
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -288.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 288,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -460.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 460,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -294.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 294,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 20.0,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 10.385415133333334
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -689.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 689,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -972.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 972,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -500.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 500,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 30.0,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 11.5412882
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -1090.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1090,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -1529.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1529,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -684.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 684,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 40.0,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 12.805280333333334
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -1498.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1498,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -2115.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2115,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -886.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 886,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 50.0,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 13.2052836
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -1865.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1865,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -2668.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2668,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -999.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 999,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 60.0,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 14.113530733333333
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -2284.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2284,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -3393.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3393,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -1112.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1112,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 70.0,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 13.038006
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -2713.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2713,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -3958.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3958,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -1317.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1317,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 80.0,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 11.078208600000002
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -3023.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3023,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -4578.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 4578,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -1657.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1657,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 90.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 12.580948666666668
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -3411.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3411,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -5180.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 5180,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -1822.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1822,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 100.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 11.456277933333332
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -3851.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3851,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -5781.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 5781,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -1989.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 1989,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 110.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 11.4551706
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -4301.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 4301,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -6353.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 6353,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -2168.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2168,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 120.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 11.1843222
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -4789.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 4789,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -7006.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 7006,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -2371.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2371,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 130.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 12.491272
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -5060.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 5060,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -7649.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 7649,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -2597.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2597,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 140.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 12.693432533333333
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -5497.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 5497,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -8166.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 8166,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -2791.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2791,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 150.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 13.511614533333333
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -5899.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 5899,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -8770.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 8770,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -2971.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 2971,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 160.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 12.394328
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -6282.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 6282,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -9408.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 9408,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -3127.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3127,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 170.1,
+  "cola": {
+   "total": 15,
+   "by_user": {
+    "3": 5,
+    "4": 5,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 15
+   },
+   "average_wait_seconds": 11.7940648
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -6741.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 6741,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -9977.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 9977,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -3353.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3353,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 180.1,
+  "cola": {
+   "total": 14,
+   "by_user": {
+    "3": 5,
+    "4": 4,
+    "2": 5
+   },
+   "by_model": {
+    "llama3.2:1b": 14
+   },
+   "average_wait_seconds": 13.589022857142856
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -7122.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 7122,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -10585.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 10585,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -3531.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3531,
+    "active_requests": 0
+   }
+  ]
+ },
+ {
+  "t_s": 190.1,
+  "cola": {
+   "total": 2,
+   "by_user": {
+    "2": 2
+   },
+   "by_model": {
+    "llama3.2:1b": 2
+   },
+   "average_wait_seconds": 31.9459515
+  },
+  "reparto": [
+   {
+    "user_id": 1,
+    "weight": 10.0,
+    "deficit": -31.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 31,
+    "active_requests": 0
+   },
+   {
+    "user_id": 3,
+    "weight": 2.0,
+    "deficit": -7601.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 7601,
+    "active_requests": 0
+   },
+   {
+    "user_id": 4,
+    "weight": 3.0,
+    "deficit": -10906.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 10906,
+    "active_requests": 0
+   },
+   {
+    "user_id": 2,
+    "weight": 1.0,
+    "deficit": -3823.0,
+    "burst_credits": 0.0,
+    "recent_tokens": 3823,
+    "active_requests": 0
+   }
+  ]
+ }
+]

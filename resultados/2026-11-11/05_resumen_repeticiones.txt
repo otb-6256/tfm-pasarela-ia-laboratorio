@@ -1,0 +1,38 @@
+Resumen de las repeticiones de la prueba de reparto con carga sostenida (2026-11-11)
+Misma configuración que la ejecución del 2026-11-10: 180 s, max_tokens=60, backend con 1 petición concurrente
+
+### Repetición 1 (5 clientes por usuario), 2026-11-11T18:26:26+0100
+# Resultado
+  total: 262 peticiones; códigos HTTP: {200: 262}
+  ventana analizada: de 20 s a 180 s (220 peticiones, 19150 tokens)
+  usuario         peso  peticiones   % pet.    tokens  % tokens  % según el peso  latencia media  latencia mediana
+  lab_estudiante     1          71    32.3%      6384     33.3%            16.7%          11.4 s             9.3 s
+  lab_staff          2          73    33.2%      6463     33.7%            33.3%          10.9 s            11.3 s
+  lab_faculty        3          76    34.5%      6303     32.9%            50.0%          10.0 s             8.2 s
+
+### Repetición 2 (5 clientes por usuario), 2026-11-11T18:30:26+0100
+# Resultado
+  total: 236 peticiones; códigos HTTP: {200: 236}
+  ventana analizada: de 20 s a 180 s (199 peticiones, 18164 tokens)
+  usuario         peso  peticiones   % pet.    tokens  % tokens  % según el peso  latencia media  latencia mediana
+  lab_estudiante     1          62    31.2%      5909     32.5%            16.7%          13.6 s            11.5 s
+  lab_staff          2          65    32.7%      6060     33.4%            33.3%          12.7 s            14.0 s
+  lab_faculty        3          72    36.2%      6195     34.1%            50.0%          11.6 s            10.6 s
+
+### Repetición 3 (5 clientes por usuario), 2026-11-11T18:34:22+0100
+# Resultado
+  total: 243 peticiones; códigos HTTP: {200: 243}
+  ventana analizada: de 20 s a 180 s (206 peticiones, 18496 tokens)
+  usuario         peso  peticiones   % pet.    tokens  % tokens  % según el peso  latencia media  latencia mediana
+  lab_estudiante     1          64    31.1%      5916     32.0%            16.7%          13.0 s             9.6 s
+  lab_staff          2          70    34.0%      6147     33.2%            33.3%          12.0 s            14.1 s
+  lab_faculty        3          72    35.0%      6433     34.8%            50.0%          11.1 s             9.5 s
+
+### Variante (2 clientes por usuario), 2026-11-11T18:38:16+0100
+# Resultado
+  total: 271 peticiones; códigos HTTP: {200: 269, 429: 2}
+  ventana analizada: de 20 s a 180 s (244 peticiones, 20354 tokens)
+  usuario         peso  peticiones   % pet.    tokens  % tokens  % según el peso  latencia media  latencia mediana
+  lab_estudiante     1          78    32.0%      6458     31.7%            16.7%           4.1 s             2.0 s
+  lab_staff          2          79    32.4%      6697     32.9%            33.3%           4.0 s             2.9 s
+  lab_faculty        3          87    35.7%      7199     35.4%            50.0%           4.0 s             2.9 s

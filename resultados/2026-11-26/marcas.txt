@@ -1,0 +1,6 @@
+1795700629 inicio control
+1795700847 fin control
+1795700877 inicio sin_bonificacion
+1795701093 fin sin_bonificacion
+1795701123 inicio sin_reajuste
+1795701341 fin sin_reajuste

@@ -1,0 +1,25 @@
+Fecha: 2026-11-26T14:57:50+0100
+grupo creado: 200 {'id': 10, 'name': 'lab_cuota2'}
+usuario creado: 200 lab_cuota2 | clave creada: 200
+Presupuesto del grupo: 400 tokens; estado inicial: {'tokens_usados': 0, 'presupuesto': 400}
+
+# 1. Una petición cada 5 s hasta que la pasarela la rechace (max_tokens=60)
+  t=  1.7 s | petición  1: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  t=  8.0 s | petición  2: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  t= 14.3 s | petición  3: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  t= 20.5 s | petición  4: HTTP 200 | tokens 89 | {'tokens_usados': 0, 'presupuesto': 400}
+  t= 26.8 s | petición  5: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 33.1 s | petición  6: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 39.3 s | petición  7: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 45.6 s | petición  8: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 51.8 s | petición  9: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 58.1 s | petición 10: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 64.2 s | petición 11: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 70.5 s | petición 12: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 76.7 s | petición 13: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 83.0 s | petición 14: HTTP 200 | tokens 89 | {'tokens_usados': 356, 'presupuesto': 400}
+  t= 88.0 s | petición 15: HTTP 429 | tokens None | {'tokens_usados': 1246, 'presupuesto': 400} | Token quota exceeded
+
+# 2. Se sube el presupuesto del grupo a 5000 tokens
+  PATCH del grupo: HTTP 200
+  nueva petición: HTTP 200 | {'tokens_usados': 1246, 'presupuesto': 5000}

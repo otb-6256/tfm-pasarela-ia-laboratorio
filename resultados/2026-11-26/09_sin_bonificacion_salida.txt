@@ -1,0 +1,22 @@
+Fecha: 2026-11-26T14:48:21+0100
+Parámetros: duración 180 s, 5 clientes por usuario, max_tokens=60, modelo llama3.2:1b
+Backend limitado: HTTP 200, max_concurrent=1
+
+# Estado del reparto antes de empezar
+  usuario 1 | peso 10.0 | déficit -31.0 | créditos de ráfaga 0.0 | tokens recientes 31
+
+# Resultado
+  total: 242 peticiones; códigos HTTP: {200: 242}
+  ventana analizada: de 20 s a 180 s (203 peticiones, 18321 tokens)
+  usuario         peso  peticiones   % pet.    tokens  % tokens  % según el peso  latencia media  latencia mediana
+  lab_estudiante     1          62    30.5%      5882     32.1%            16.7%          13.0 s             9.8 s
+  lab_staff          2          68    33.5%      6201     33.8%            33.3%          11.6 s             9.9 s
+  lab_faculty        3          73    36.0%      6238     34.0%            50.0%          11.0 s             9.4 s
+
+# Estado del reparto al terminar
+  usuario 1 | peso 10.0 | déficit 7153.0 | créditos de ráfaga 0.0 | tokens recientes 31
+  usuario 2 | peso 1.0 | déficit 448.0 | créditos de ráfaga 0.0 | tokens recientes 6736
+  usuario 3 | peso 2.0 | déficit -183.0 | créditos de ráfaga 0.0 | tokens recientes 7367
+  usuario 4 | peso 3.0 | déficit -500.0 | créditos de ráfaga 0.0 | tokens recientes 7684
+
+Backend restaurado: HTTP 200, max_concurrent=2

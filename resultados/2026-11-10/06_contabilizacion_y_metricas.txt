@@ -1,0 +1,21 @@
+Fecha: 2026-11-10T22:36:01+01:00
+
+### Contabilización por usuario (tabla requests de MindRouter)
++----------------+----------+------+------------+----------------+---------------+--------------+
+| usuario        | grupo    | peso | peticiones | tokens_entrada | tokens_salida | tokens_total |
++----------------+----------+------+------------+----------------+---------------+--------------+
+| admin          | admin    |   10 |          7 |            167 |          2052 |         2219 |
+| lab_estudiante | students |    1 |        113 |           5219 |          3848 |         9067 |
+| lab_staff      | staff    |    2 |        123 |           5587 |          3503 |         9090 |
+| lab_faculty    | faculty  |    3 |        122 |           5896 |          3677 |         9573 |
++----------------+----------+------+------------+----------------+---------------+--------------+
+
+### GET /api/admin/top-users
+{"window":"1h","window_seconds":3600,"users":[{"user_id":4,"username":"lab_faculty","full_name":"Usuario de prueba (faculty)","group_name":"Faculty","account_type":"local","is_active":true,"top_model":"llama3.2:1b","request_count":117,"prompt_tokens":5896,"completion_tokens":3677,"total_tokens":9573,"top_api_key_id":4,"top_api_key_name":"clave-laboratorio"},{"user_id":3,"username":"lab_staff","full_name":"Usuario de prueba (staff)","group_name":"Staff","account_type":"local","is_active":true,"top_model":"llama3.2:1b","request_count":113,"prompt_tokens":5587,"completion_tokens":3503,"total_tokens":9090,"top_api_key_id":3,"top_api_key_name":"clave-laboratorio"},{"user_id":2,"username":"lab_estudiante","full_name":"Usuario de prueba (students)","group_name":"Students","account_type":"local","is_active":true,"top_model":"llama3.2:1b","request_count":104,"prompt_tokens":5219,"completion_token
+
+
+### GET /metrics (Prometheus), extracto
+mindrouter_queue_size 0.0
+mindrouter_active_backends 1.0
+mindrouter_dlp_queue_size 0.0
+mindrouter_dlp_queue_dropped 0.0

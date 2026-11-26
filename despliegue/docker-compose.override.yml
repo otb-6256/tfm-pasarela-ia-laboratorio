@@ -1,0 +1,16 @@
+# Laboratorio TFM (2026-11-10). Cambios respecto al compose original:
+#  - DNS: el original fija resolutores del campus de origen.
+#  - MariaDB en el puerto 3316: en esta VM ya hay un MySQL propio en 127.0.0.1:3306.
+services:
+  app:
+    dns: !override
+      - 1.1.1.1
+      - 9.9.9.9
+    environment:
+      - DATABASE_URL=mysql+pymysql://mindrouter:${MYSQL_PASSWORD}@127.0.0.1:3316/mindrouter
+  mcp:
+    environment:
+      - DATABASE_URL=mysql+pymysql://mindrouter:${MYSQL_PASSWORD}@127.0.0.1:3316/mindrouter
+  mariadb:
+    environment:
+      - MYSQL_TCP_PORT=3316

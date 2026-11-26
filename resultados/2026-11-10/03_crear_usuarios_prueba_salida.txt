@@ -1,0 +1,16 @@
+usuario: {'id': 2, 'username': 'lab_estudiante', 'group_name': 'Students', 'is_active': True}
+clave creada: mr2_r4jL… clave-laboratorio
+usuario: {'id': 3, 'username': 'lab_staff', 'group_name': 'Staff', 'is_active': True}
+clave creada: mr2_Dfqy… clave-laboratorio
+usuario: {'id': 4, 'username': 'lab_faculty', 'group_name': 'Faculty', 'is_active': True}
+clave creada: mr2_b2Eo… clave-laboratorio
+
+Grupos y pesos:
+  admin | peso 10 | presupuesto de tokens 0 | rpm 1000 | usuarios 1
+  auditor | peso 1 | presupuesto de tokens 100000 | rpm 30 | usuarios 0
+  faculty | peso 3 | presupuesto de tokens 1000000 | rpm 120 | usuarios 1
+  nerds | peso 2 | presupuesto de tokens 0 | rpm 60 | usuarios 0
+  other | peso 1 | presupuesto de tokens 100000 | rpm 30 | usuarios 0
+  researchers | peso 3 | presupuesto de tokens 1000000 | rpm 120 | usuarios 0
+  staff | peso 2 | presupuesto de tokens 500000 | rpm 60 | usuarios 1
+  students | peso 1 | presupuesto de tokens 100000 | rpm 30 | usuarios 1

@@ -1,0 +1,38 @@
+Fecha: 2026-11-10T22:31:13+0100
+
+# 1. Control de acceso: un usuario no administrador llama a la API de administración
+  lab_estudiante  GET /api/admin/backends -> HTTP 403
+  lab_staff       GET /api/admin/backends -> HTTP 403
+  lab_faculty     GET /api/admin/backends -> HTTP 403
+  admin           GET /api/admin/backends -> HTTP 200
+
+# 2. Se limita el backend a 1 petición concurrente para forzar la contención
+  PATCH /api/admin/backends/1 -> HTTP 200, max_concurrent=1
+
+# 2b. Estado del reparto antes de empezar (déficit acumulado de pruebas anteriores)
+  usuario 1 | peso 10.0 | déficit -562.0 | créditos de ráfaga 1000.0 | tokens recientes 62
+  usuario 3 | peso 2.0 | déficit -718.0 | créditos de ráfaga 1000.0 | tokens recientes 718
+  usuario 2 | peso 1.0 | déficit -743.0 | créditos de ráfaga 1000.0 | tokens recientes 743
+  usuario 4 | peso 3.0 | déficit -750.0 | créditos de ráfaga 1000.0 | tokens recientes 750
+
+# 3. 28 peticiones por usuario, enviadas a la vez (max_tokens=60)
+  total: 84 peticiones, 53 con HTTP 200, duración 40.7 s
+  códigos HTTP: {200: 53, 500: 31}
+
+# 4. Orden de finalización (E = estudiante, S = staff, F = faculty)
+  xxxxxxxFSFxxExxxxxxxxxxxxxxxxxxxxxxSSFFEFFFFFESFSSFFFEFEFSSFEEFESEEFSSSEESSEEFEEESFS
+
+# 5. Resumen por usuario (solo HTTP 200)
+  usuario         peso    ok    orden medio   latencia media   latencia mediana    en el primer tercio
+  lab_estudiante     1    17           62.8           27.2 s             28.2 s                      3
+  lab_staff          2    16           58.4           24.8 s             27.4 s                      4
+  lab_faculty        3    20           48.9           19.4 s             18.4 s                     10
+
+# 5b. Periodo de contención: hasta t = 38.8 s, cuando termina el primer usuario (lab_estudiante)
+  usuario         peso   peticiones     % pet.       tokens   % tokens    % según el peso
+  lab_estudiante     1           17      34.0%         1524      38.9%              16.7%
+  lab_staff          2           14      28.0%          878      22.4%              33.3%
+  lab_faculty        3           19      38.0%         1512      38.6%              50.0%
+
+# 6. Se restaura el límite del backend
+  PATCH /api/admin/backends/1 -> HTTP 200, max_concurrent=2

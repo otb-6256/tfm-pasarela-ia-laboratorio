@@ -1,0 +1,26 @@
+Fecha: 2026-11-11T18:42:04+0100
+Parada del backend en t=40 s; arranque en t=220 s; fin en t=400 s
+
+# Cambios de estado del backend según la pasarela
+  t=   0.0 s  healthy
+  t=  40.2 s  EVENTO: contenedor de Ollama detenido
+  t=  40.2 s  unhealthy
+  t= 220.1 s  EVENTO: contenedor de Ollama arrancado
+  t= 221.8 s  healthy
+
+# Respuestas al cliente por tramo
+  antes de la parada    20 peticiones | códigos HTTP {200: 20} | latencia mediana 0.25 s, máxima 0.38 s
+  backend detenido      90 peticiones | códigos HTTP {502: 1, 503: 89} | latencia mediana 0.02 s, máxima 0.09 s
+  tras el arranque      90 peticiones | códigos HTTP {200: 89, 503: 1} | latencia mediana 0.24 s, máxima 2.85 s
+
+# Primeras respuestas de error tras la parada
+  t=  40.0 s  HTTP 502  0.09 s  {"detail":"All 3 backend attempts failed. Last error: ConnectError: All connection attempts failed"}
+  t=  42.1 s  HTTP 503  0.02 s  {"detail":{"error":{"message":"The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr
+  t=  44.1 s  HTTP 503  0.02 s  {"detail":{"error":{"message":"The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr
+  t=  46.1 s  HTTP 503  0.02 s  {"detail":{"error":{"message":"The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr
+
+# Tipos de error durante la parada
+   89 x HTTP 503  {"detail":{"error":{"message":"The model 'llama3.2:1b' is temporarily 
+    1 x HTTP 502  {"detail":"All 3 backend attempts failed. Last error: ConnectError: Al
+
+# Recuperación: primera petición correcta enviada en t=222.2 s (2.2 s después del arranque del contenedor), latencia 2.85 s

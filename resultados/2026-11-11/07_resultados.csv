@@ -1,0 +1,201 @@
+n,enviada_s,http,latencia_s,detalle
+1,0.0,200,0.2,
+2,2.0,200,0.27,
+3,4.0,200,0.25,
+4,6.0,200,0.24,
+5,8.0,200,0.23,
+6,10.0,200,0.23,
+7,12.0,200,0.32,
+8,14.0,200,0.25,
+9,16.0,200,0.25,
+10,18.0,200,0.23,
+11,20.0,200,0.23,
+12,22.0,200,0.32,
+13,24.0,200,0.27,
+14,26.0,200,0.25,
+15,28.0,200,0.23,
+16,30.0,200,0.38,
+17,32.0,200,0.33,
+18,34.0,200,0.27,
+19,36.0,200,0.29,
+20,38.0,200,0.26,
+21,40.0,502,0.09,"{""detail"":""All 3 backend attempts failed. Last error: ConnectError: All connection attempts failed""}"
+22,42.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+23,44.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+24,46.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+25,48.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+26,50.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+27,52.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+28,54.1,503,0.03,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+29,56.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+30,58.1,503,0.03,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+31,60.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+32,62.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+33,64.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+34,66.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+35,68.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+36,70.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+37,72.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+38,74.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+39,76.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+40,78.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+41,80.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+42,82.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+43,84.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+44,86.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+45,88.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+46,90.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+47,92.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+48,94.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+49,96.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+50,98.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+51,100.1,503,0.03,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+52,102.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+53,104.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+54,106.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+55,108.1,503,0.06,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+56,110.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+57,112.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+58,114.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+59,116.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+60,118.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+61,120.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+62,122.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+63,124.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+64,126.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+65,128.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+66,130.1,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+67,132.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+68,134.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+69,136.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+70,138.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+71,140.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+72,142.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+73,144.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+74,146.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+75,148.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+76,150.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+77,152.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+78,154.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+79,156.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+80,158.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+81,160.2,503,0.03,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+82,162.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+83,164.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+84,166.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+85,168.2,503,0.01,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+86,170.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+87,172.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+88,174.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+89,176.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+90,178.2,503,0.01,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+91,180.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+92,182.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+93,184.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+94,186.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+95,188.2,503,0.01,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+96,190.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+97,192.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+98,194.2,503,0.03,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+99,196.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+100,198.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+101,200.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+102,202.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+103,204.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+104,206.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+105,208.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+106,210.2,503,0.03,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+107,212.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+108,214.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+109,216.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+110,218.2,503,0.02,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+111,220.2,503,0.0,"{""detail"":{""error"":{""message"":""The model 'llama3.2:1b' is temporarily unavailable — no healthy backend is curr"
+112,222.2,200,2.85,
+113,224.2,200,1.0,
+114,226.2,200,0.23,
+115,228.2,200,0.24,
+116,230.2,200,0.24,
+117,232.2,200,0.29,
+118,234.2,200,0.25,
+119,236.2,200,0.23,
+120,238.3,200,0.23,
+121,240.3,200,0.23,
+122,242.3,200,0.24,
+123,244.3,200,0.23,
+124,246.3,200,0.24,
+125,248.3,200,0.23,
+126,250.3,200,0.25,
+127,252.3,200,0.48,
+128,254.3,200,0.27,
+129,256.3,200,0.25,
+130,258.3,200,0.26,
+131,260.3,200,0.23,
+132,262.3,200,0.23,
+133,264.3,200,0.22,
+134,266.3,200,0.22,
+135,268.3,200,0.23,
+136,270.3,200,0.24,
+137,272.3,200,0.24,
+138,274.3,200,0.23,
+139,276.3,200,0.24,
+140,278.3,200,0.23,
+141,280.3,200,0.24,
+142,282.3,200,0.24,
+143,284.3,200,0.23,
+144,286.3,200,0.42,
+145,288.3,200,0.23,
+146,290.3,200,0.23,
+147,292.3,200,0.28,
+148,294.3,200,0.23,
+149,296.3,200,0.24,
+150,298.3,200,0.3,
+151,300.3,200,0.23,
+152,302.3,200,0.24,
+153,304.3,200,0.24,
+154,306.3,200,0.26,
+155,308.3,200,0.3,
+156,310.3,200,0.24,
+157,312.3,200,0.25,
+158,314.3,200,0.23,
+159,316.3,200,0.27,
+160,318.3,200,0.23,
+161,320.3,200,0.23,
+162,322.3,200,0.23,
+163,324.3,200,0.23,
+164,326.3,200,0.23,
+165,328.3,200,0.22,
+166,330.3,200,0.23,
+167,332.3,200,0.23,
+168,334.3,200,0.23,
+169,336.3,200,0.23,
+170,338.3,200,0.23,
+171,340.3,200,0.23,
+172,342.3,200,0.23,
+173,344.3,200,0.23,
+174,346.3,200,0.24,
+175,348.4,200,0.25,
+176,350.4,200,0.26,
+177,352.4,200,0.25,
+178,354.4,200,0.25,
+179,356.4,200,0.24,
+180,358.4,200,0.26,
+181,360.4,200,0.25,
+182,362.4,200,0.26,
+183,364.4,200,0.23,
+184,366.4,200,0.26,
+185,368.4,200,0.23,
+186,370.4,200,0.3,
+187,372.4,200,0.26,
+188,374.4,200,0.2,
+189,376.4,200,0.26,
+190,378.4,200,0.27,
+191,380.4,200,0.49,
+192,382.4,200,0.24,
+193,384.4,200,0.23,
+194,386.4,200,0.23,
+195,388.4,200,0.23,
+196,390.4,200,0.23,
+197,392.4,200,0.22,
+198,394.4,200,0.24,
+199,396.4,200,0.23,
+200,398.4,200,0.23,
